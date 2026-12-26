@@ -90,12 +90,10 @@ Currently, these are the Mice I have and have modded
 ### VXE R1 Pro
 <details>
 	<a href="VXE%20R1%20SE%2B/Vxe/VXE%20R1%20PRO/R1%20Fenrir%20Pro.step" width="80"><img src="Images/R1 Pro Fenrir.jpg">
-	<h3>VXE R1 Fenrir Pro</h3> </a>
-	The non-SE versions of the VXE uses a Paw3395 so it is shorter. It allows me to make a mod with similar shape of the Gwolves Fenrir Pro. This one includes side buttons. Sensor is a bit far back given its a full size mod.<br>
+	<h3>VXE R1 PRO Fenrir Pro (no side buttons)</h3> </a>
+	Pretty much the same as the Base version, the mounting holes on the back are further forward in this one though. Comissioned without the side buttons so this version does not have it.<br>
 	<ul>
 		<li>Print The Clicks Sideways on the bed with supports (Middle side on bed)</li>
-		<li>Side buttons Laying down with Normal Supports (The knobs touching the bed)</li>
-		<li>The side button pcb would need to be cut at the back side to fit the shell. You can still put this back the original shell.</li>
 		<li>Shell normal orientation with supports</li>
 	</ul>
 	<br>
