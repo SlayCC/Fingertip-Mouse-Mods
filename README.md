@@ -19,6 +19,8 @@ Currently, these are the Mice I have and have modded
 <ul>
 	<li> Keychron M4 - Cheapest dedicated Fingertip Mouse, Great for modding as Keychron open sources their designs. </li>
 	<li> ATK VXE R1 SE+ - 20$ Gold Standard Mouse, so I decided to get one and mod it. </li>
+	<li> ATK VXE R1 - Paw 3395 version of the VXE, so I decided to get one and mod it too. </li>
+	<li> ATK VXE R1 Pro - Pretty much the same as the base version, back mounting screws a bit further, borrowed. </li>
 	<li> Attack Shark X3 - Comissioned by my friend, not my mouse
 
 <!-- GETTING STARTED -->
