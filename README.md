@@ -7,8 +7,6 @@ Fingerip Mouse is an underrated genre of mice in my opinion, and I am an avid fa
 
 These mods aim to bring Fingertip Style Mouse to more people by modifying cheaper mice as most of them go for 100$+ which is ridiculous to me. All of these are printed in PLA on my A1 Mini, but you can use whatever you prefer.
 
-<br>
-
 ## NOTES:
 Some of the clicks might have pre travel, bending stems of the clicks will solve this, breaking isn't a big issue since the travel is pretty short on mouse clicks.
 Some tolerances depending on the printer, there might be post-processing on your end so sandpaper and a cutter/blade will be handy.
